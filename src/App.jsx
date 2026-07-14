@@ -1,5 +1,8 @@
 import InvestmentInput from "./components/InvestmentInput.jsx";
 
+import { INVESTMENT_VARIABLES } from "./constants/invesment.js"
+import TableHeader from "./components/TableHeader.jsx";
+
 function App() {
   return (
     <main>
@@ -15,6 +18,11 @@ function App() {
               <InvestmentInput label="expectedReturn" />
               <InvestmentInput label="duration" />
           </div>
+      </div>
+      <div>
+          <table id="result">
+            <TableHeader headers={INVESTMENT_VARIABLES}/>
+          </table>
       </div>
     </main>
   )
