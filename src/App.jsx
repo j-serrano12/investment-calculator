@@ -6,14 +6,14 @@ function App() {
       <div id="user-input">
           {/* Row 1: Left and Right Columns */}
           <div className="input-group">
-              <InvestmentInput label="Initial Investment" />
-              <InvestmentInput label="Annual Investment" />
+              <InvestmentInput label="initialInvestment" />
+              <InvestmentInput label="annualInvestment" />
           </div>
 
           {/* Row 2: Left and Right Columns */}
           <div className="input-group">
-              <InvestmentInput label="Expected Return" />
-              <InvestmentInput label="Duration" />
+              <InvestmentInput label="expectedReturn" />
+              <InvestmentInput label="duration" />
           </div>
       </div>
     </main>
